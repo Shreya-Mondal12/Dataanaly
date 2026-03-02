@@ -1,0 +1,43 @@
+/* src/index.css – global resets & CSS variables */
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap');
+
+:root {
+  --bg:       #080c14;
+  --surface:  #0f1623;
+  --surface2: #162030;
+  --border:   #1e2d44;
+  --accent:   #00d4ff;
+  --accent2:  #ff6b35;
+  --accent3:  #7c3aed;
+  --text:     #e2eaf5;
+  --muted:    #4a6080;
+  --glow:     rgba(0, 212, 255, 0.15);
+  --radius:   14px;
+
+  font-family: 'Syne', sans-serif;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0,212,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,212,255,0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+button { cursor: pointer; font-family: inherit; }
+input  { font-family: inherit; }
